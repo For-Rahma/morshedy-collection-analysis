@@ -6,8 +6,7 @@ A 35-page Power BI report for **Morshedy Group**, a real estate developer that s
 
 > Graduation project, Route Data Analysis track.
 
-![Home page](assets/screenshots/home.png)
-
+![Home page](morshedy_home.gif)
 ## 1. Business problem
 
 Collections data lived in eight separate project workbooks with Arabic labels, mixed text-and-amount installment cells and summary rows inside the data. Finance could not compare delinquency, bank exposure and project risk side by side.
@@ -63,7 +62,7 @@ The source data contains customer names and ID numbers, so **it is not included 
 | Invoiced Amount | Collected Amount plus Outstanding Amount |
 | OLD / NEW | Records before the selected start date vs inside the selected range |
 
-The full list is in [`dax/measures.md`](dax/measures.md).
+
 
 ## 7. Report structure (35 pages)
 
@@ -76,7 +75,6 @@ The full list is in [`dax/measures.md`](dax/measures.md).
 
 Every analytical page has a Home button, a Project Completion % indicator and a No of Units card. Project pages share one template with a dynamic project identity panel (photo, name, units, sold %, completion %, totals).
 
-![Overall page](assets/screenshots/overall.png)
 
 ## 8. Key insights
 
@@ -101,9 +99,8 @@ Every analytical page has a Home button, a Project Completion % indicator and a 
 ```
 report/         Power BI report (.pbix)
 theme/          Power BI theme JSON (dark navy and gold)
-assets/         Page backgrounds, Home animation, project photos, screenshots
+ Page backgrounds, Home animation, project photos
 docs/           Presentation (PDF / PPTX)
-dax/            Measures in text form
 ```
 
 ## 11. How to open
